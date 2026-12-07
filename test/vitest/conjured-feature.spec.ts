@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { GildedRose, Item } from '@/gilded-rose';
 
-describe.skip('Conjured feature', () => {
+describe('Conjured feature', () => {
   it('loses two quality per day', () => {
     const item = new Item('Conjured Mana Cake', 10, 20);
     new GildedRose([item]).updateQuality();

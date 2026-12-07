@@ -98,13 +98,6 @@ describe('GildedRose', () => {
     });
   });
 
-  describe('Conjured items before the feature is implemented', () => {
-    it('currently degrades like a normal item', () => {
-      expectItemState(updateOnce('Conjured Mana Cake', 10, 20), 9, 19);
-      expectItemState(updateOnce('Conjured Mana Cake', 0, 20), -1, 18);
-    });
-  });
-
   describe('inventory', () => {
     it('updates each item independently', () => {
       const items = [

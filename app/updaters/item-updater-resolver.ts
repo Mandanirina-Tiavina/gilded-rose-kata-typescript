@@ -7,6 +7,10 @@ import { SulfurasUpdater } from './sulfuras-updater';
 
 export class ItemUpdaterResolver {
   resolve(item: Item): ItemUpdater {
+    if (item.name.startsWith('Conjured')) {
+      return new DegradingItemUpdater(2);
+    }
+
     switch (item.name) {
       case 'Aged Brie':
         return new AgedBrieUpdater();
